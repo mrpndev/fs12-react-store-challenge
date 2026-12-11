@@ -1,0 +1,3 @@
+.product-card { overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2rem rgba(16, 42, 67, .12) !important; }
+.product-art { display: grid; place-items: center; min-height: 150px; background: #e6f4f1; font-size: 4rem; }
